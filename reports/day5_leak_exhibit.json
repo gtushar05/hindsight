@@ -1,0 +1,26 @@
+{
+  "AAPL": {
+    "rmse_honest": 19.388754382618927,
+    "rmse_leaky": 4.232989776045943,
+    "rmse_naive_lag": 2.457660864290441,
+    "honest_vs_leaky_ratio": 4.58039244326502
+  },
+  "JNJ": {
+    "rmse_honest": 4.799656110347661,
+    "rmse_leaky": 3.3331172817936285,
+    "rmse_naive_lag": 1.6525813412701529,
+    "honest_vs_leaky_ratio": 1.4399901667321031
+  },
+  "JPM": {
+    "rmse_honest": 5.8761330482728855,
+    "rmse_leaky": 4.617155064540537,
+    "rmse_naive_lag": 2.137813579737641,
+    "honest_vs_leaky_ratio": 1.27267396614015
+  },
+  "XOM": {
+    "rmse_honest": 2.7533643022115837,
+    "rmse_leaky": 2.0713612641351675,
+    "rmse_naive_lag": 1.1873173912216397,
+    "honest_vs_leaky_ratio": 1.3292535444613354
+  }
+}

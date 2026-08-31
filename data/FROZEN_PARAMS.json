@@ -1,0 +1,9 @@
+{
+  "momentum_k": 126,
+  "selected_on": "dev, net portfolio Sharpe @10bps",
+  "candidates": {
+    "63": 0.7170697050096612,
+    "126": 0.8929481735097367,
+    "252": 0.6772916999623818
+  }
+}
