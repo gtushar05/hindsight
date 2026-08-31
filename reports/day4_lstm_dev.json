@@ -1,0 +1,82 @@
+{
+  "inner_split": "2019-01-01",
+  "purge": 60,
+  "tickers": {
+    "AAPL": {
+      "rmse_lstm": 19.388754382618927,
+      "rmse_naive_lag": 2.457660864290441,
+      "mae_pred_vs_today": 15.041992144163105,
+      "mae_pred_vs_target": 15.176913299850574,
+      "corr_pred_vs_realized_return": 0.10692854310314043,
+      "n": 947
+    },
+    "JNJ": {
+      "rmse_lstm": 4.799656110347661,
+      "rmse_naive_lag": 1.6525813412701529,
+      "mae_pred_vs_today": 3.7021552799083866,
+      "mae_pred_vs_target": 3.897192711951187,
+      "corr_pred_vs_realized_return": 0.09758399494677265,
+      "n": 947
+    },
+    "JPM": {
+      "rmse_lstm": 5.8761330482728855,
+      "rmse_naive_lag": 2.137813579737641,
+      "mae_pred_vs_today": 4.4154470878947505,
+      "mae_pred_vs_target": 4.728815837069777,
+      "corr_pred_vs_realized_return": 0.09597234704388355,
+      "n": 947
+    },
+    "XOM": {
+      "rmse_lstm": 2.7533643022115837,
+      "rmse_naive_lag": 1.1873173912216397,
+      "mae_pred_vs_today": 1.5588775221215383,
+      "mae_pred_vs_target": 1.815160858976048,
+      "corr_pred_vs_realized_return": 0.011185228757573287,
+      "n": 947
+    }
+  },
+  "traded": {
+    "lstm": {
+      "sharpe_net10bps": 0.29540593843555285,
+      "total_net_return": 0.13162382787609572
+    },
+    "persistence": {
+      "sharpe_net10bps": -0.47202320010382826,
+      "total_net_return": -0.26143480363041083
+    },
+    "buy_and_hold": {
+      "sharpe_net10bps": 0.9273303215011938,
+      "total_net_return": 1.1746661760467774
+    },
+    "lstm_vs_persistence_paired": {
+      "delta_point": 0.7674291385393811,
+      "lo": -0.4555348074777992,
+      "hi": 1.82273602073887,
+      "verdict": "not separable"
+    },
+    "lstm_vs_buyhold_paired": {
+      "delta_point": -0.6319243830656409,
+      "lo": -1.5768898162535994,
+      "hi": 0.09059508351791423,
+      "verdict": "not separable"
+    }
+  },
+  "frozen_models": {
+    "AAPL": {
+      "sha256": "11a8518f054a86dc660f16209c09962004d37f6498fb68a07237561c7518a77d",
+      "trained_on": "dev<2022-12-30"
+    },
+    "JNJ": {
+      "sha256": "9e2e7dc88d6fb7073d98457fe4804ed6d1f3a91c43e00ba1eb190e7f21c66eeb",
+      "trained_on": "dev<2022-12-30"
+    },
+    "JPM": {
+      "sha256": "904829def6fa6de37c68d028068d8b9dea25790b79bf2d9e65f06db4d77a1f0b",
+      "trained_on": "dev<2022-12-30"
+    },
+    "XOM": {
+      "sha256": "99b5323c7c61b18e4c581e2360439cbd420ce0ee98c5cde6e09e2ce0780185ea",
+      "trained_on": "dev<2022-12-30"
+    }
+  }
+}
