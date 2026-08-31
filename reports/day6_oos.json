@@ -1,0 +1,342 @@
+{
+  "protocol": "PREREGISTRATION.md \u2014 one-shot OOS evaluation",
+  "momentum_k": 126,
+  "costs_bps": [
+    0,
+    5,
+    10,
+    25
+  ],
+  "exhibit": {
+    "AAPL": {
+      "rmse_lstm": 10.254752032200065,
+      "rmse_naive_lag": 3.229261608465954,
+      "mae_pred_vs_today": 7.7257212535141955,
+      "mae_pred_vs_target": 8.204621491770737,
+      "corr_pred_vs_realized_return": 0.027443016731010947,
+      "n": 751
+    },
+    "JNJ": {
+      "rmse_lstm": 3.2727685445042867,
+      "rmse_naive_lag": 1.6614925878821178,
+      "mae_pred_vs_today": 2.1501690877983006,
+      "mae_pred_vs_target": 2.495960598206298,
+      "corr_pred_vs_realized_return": 0.017873692845459543,
+      "n": 751
+    },
+    "JPM": {
+      "rmse_lstm": 11.66039689668217,
+      "rmse_naive_lag": 3.0770074132158594,
+      "mae_pred_vs_today": 7.672776974938362,
+      "mae_pred_vs_target": 8.217633426752611,
+      "corr_pred_vs_realized_return": 0.019828242625081656,
+      "n": 751
+    },
+    "XOM": {
+      "rmse_lstm": 2.7092691784055316,
+      "rmse_naive_lag": 1.4735117013520131,
+      "mae_pred_vs_today": 1.934215253620173,
+      "mae_pred_vs_target": 2.254670388830518,
+      "corr_pred_vs_realized_return": -0.0029173915270357576,
+      "n": 751
+    }
+  },
+  "strategies": {
+    "lstm": {
+      "per_ticker_10bps": {
+        "AAPL": {
+          "sharpe": 0.11826115605701518,
+          "max_drawdown": -0.2332038109502944,
+          "annualized_turnover": 18.790945406125168,
+          "hit_rate": 0.5087719298245614,
+          "total_net_return": 0.021979064286281158,
+          "n_days": 751
+        },
+        "JNJ": {
+          "sharpe": 0.7218289985869377,
+          "max_drawdown": -0.10219983038163638,
+          "annualized_turnover": 40.266311584553925,
+          "hit_rate": 0.5234375,
+          "total_net_return": 0.16880612313216492,
+          "n_days": 751
+        },
+        "JPM": {
+          "sharpe": 0.19642665940539322,
+          "max_drawdown": -0.09831408415813492,
+          "annualized_turnover": 34.89747003994673,
+          "hit_rate": 0.5704697986577181,
+          "total_net_return": 0.044652618250060616,
+          "n_days": 751
+        },
+        "XOM": {
+          "sharpe": -0.36301607657771495,
+          "max_drawdown": -0.14257227570195352,
+          "annualized_turnover": 26.84420772303595,
+          "hit_rate": 0.4927536231884058,
+          "total_net_return": -0.09506133591099819,
+          "n_days": 751
+        }
+      },
+      "portfolio": {
+        "0bps": {
+          "sharpe": 0.7443200155594577,
+          "total_net_return": 0.13759468529452046
+        },
+        "5bps": {
+          "sharpe": 0.49423141621625455,
+          "total_net_return": 0.08752118519622543
+        },
+        "10bps": {
+          "sharpe": 0.24489063321249052,
+          "total_net_return": 0.0396428708482941
+        },
+        "25bps": {
+          "sharpe": -0.494824878616351,
+          "total_net_return": -0.09175875654045829
+        }
+      }
+    },
+    "persistence": {
+      "per_ticker_10bps": {
+        "AAPL": {
+          "sharpe": 0.41283563351454916,
+          "max_drawdown": -0.26558515843839636,
+          "annualized_turnover": 121.47003994673767,
+          "hit_rate": 0.5472154963680388,
+          "total_net_return": 0.18256148604939182,
+          "n_days": 751
+        },
+        "JNJ": {
+          "sharpe": -0.005428930147281535,
+          "max_drawdown": -0.17789143293920973,
+          "annualized_turnover": 112.0745672436751,
+          "hit_rate": 0.5535714285714286,
+          "total_net_return": -0.02538738917465122,
+          "n_days": 751
+        },
+        "JPM": {
+          "sharpe": 0.7449484923721916,
+          "max_drawdown": -0.17663319438266878,
+          "annualized_turnover": 122.14114513981357,
+          "hit_rate": 0.5630841121495327,
+          "total_net_return": 0.4068706059030718,
+          "n_days": 751
+        },
+        "XOM": {
+          "sharpe": -0.07423253876150963,
+          "max_drawdown": -0.2564889706341249,
+          "annualized_turnover": 119.12117177097204,
+          "hit_rate": 0.5282051282051282,
+          "total_net_return": -0.06886189960564082,
+          "n_days": 751
+        }
+      },
+      "portfolio": {
+        "0bps": {
+          "sharpe": 1.857364913672934,
+          "total_net_return": 0.6194553847821154
+        },
+        "5bps": {
+          "sharpe": 1.1909908377123992,
+          "total_net_return": 0.35699687064557284
+        },
+        "10bps": {
+          "sharpe": 0.5260408327204689,
+          "total_net_return": 0.137013020599015
+        },
+        "25bps": {
+          "sharpe": -1.4505483121815397,
+          "total_net_return": -0.33137061881033103
+        }
+      }
+    },
+    "mom_126": {
+      "per_ticker_10bps": {
+        "AAPL": {
+          "sharpe": 0.35449251703684,
+          "max_drawdown": -0.2049642825844441,
+          "annualized_turnover": 11.07323568575233,
+          "hit_rate": 0.5525114155251142,
+          "total_net_return": 0.14171985004972143,
+          "n_days": 751
+        },
+        "JNJ": {
+          "sharpe": -0.05148743334564365,
+          "max_drawdown": -0.33994748185237444,
+          "annualized_turnover": 13.757656458055926,
+          "hit_rate": 0.5265822784810127,
+          "total_net_return": -0.04300175556195951,
+          "n_days": 751
+        },
+        "JPM": {
+          "sharpe": 1.4607734355168298,
+          "max_drawdown": -0.24423941763159462,
+          "annualized_turnover": 1.0066577896138482,
+          "hit_rate": 0.5746388443017657,
+          "total_net_return": 1.3054923021280418,
+          "n_days": 751
+        },
+        "XOM": {
+          "sharpe": -0.4797239885008654,
+          "max_drawdown": -0.340659954939338,
+          "annualized_turnover": 16.44207723035952,
+          "hit_rate": 0.4945054945054945,
+          "total_net_return": -0.20420967415317381,
+          "n_days": 751
+        }
+      },
+      "portfolio": {
+        "0bps": {
+          "sharpe": 0.9030090045971068,
+          "total_net_return": 0.26143110250440427
+        },
+        "5bps": {
+          "sharpe": 0.8446638065084687,
+          "total_net_return": 0.24171734971321035
+        },
+        "10bps": {
+          "sharpe": 0.7862809042193256,
+          "total_net_return": 0.22230877871852361
+        },
+        "25bps": {
+          "sharpe": 0.6110521635326013,
+          "total_net_return": 0.16586771544439327
+        }
+      }
+    },
+    "meanrev_sma5": {
+      "per_ticker_10bps": {
+        "AAPL": {
+          "sharpe": 0.09985194940480573,
+          "max_drawdown": -0.25186277742521357,
+          "annualized_turnover": 59.392809587217045,
+          "hit_rate": 0.51875,
+          "total_net_return": 0.005212888003492733,
+          "n_days": 751
+        },
+        "JNJ": {
+          "sharpe": -0.2608625421407219,
+          "max_drawdown": -0.20528755920130415,
+          "annualized_turnover": 59.392809587217045,
+          "hit_rate": 0.4748603351955307,
+          "total_net_return": -0.10665732434861819,
+          "n_days": 751
+        },
+        "JPM": {
+          "sharpe": 0.6521285290311243,
+          "max_drawdown": -0.14412417572923175,
+          "annualized_turnover": 60.06391478029294,
+          "hit_rate": 0.5789473684210527,
+          "total_net_return": 0.3263859234760189,
+          "n_days": 751
+        },
+        "XOM": {
+          "sharpe": -0.31295614577596215,
+          "max_drawdown": -0.23420048054910558,
+          "annualized_turnover": 61.74167776298269,
+          "hit_rate": 0.4896755162241888,
+          "total_net_return": -0.16807647348767685,
+          "n_days": 751
+        }
+      },
+      "portfolio": {
+        "0bps": {
+          "sharpe": 0.7396280693088725,
+          "total_net_return": 0.22154748476440922
+        },
+        "5bps": {
+          "sharpe": 0.4289271230959095,
+          "total_net_return": 0.11676721277875668
+        },
+        "10bps": {
+          "sharpe": 0.11976262179256526,
+          "total_net_return": 0.0209538598707375
+        },
+        "25bps": {
+          "sharpe": -0.7956361427314761,
+          "total_net_return": -0.22002011413640887
+        }
+      }
+    },
+    "buy_and_hold": {
+      "per_ticker_10bps": {
+        "AAPL": {
+          "sharpe": 1.1633416840963164,
+          "max_drawdown": -0.33360543889941374,
+          "annualized_turnover": 0.33555259653794944,
+          "hit_rate": 0.5499334221038615,
+          "total_net_return": 1.2042711252391327,
+          "n_days": 751
+        },
+        "JNJ": {
+          "sharpe": 0.5537746000407449,
+          "max_drawdown": -0.17433262275064831,
+          "annualized_turnover": 0.33555259653794944,
+          "hit_rate": 0.5233022636484687,
+          "total_net_return": 0.27105901164311486,
+          "n_days": 751
+        },
+        "JPM": {
+          "sharpe": 1.4857115746828955,
+          "max_drawdown": -0.2442394176315943,
+          "annualized_turnover": 0.33555259653794944,
+          "hit_rate": 0.5699067909454061,
+          "total_net_return": 1.5651053748965982,
+          "n_days": 751
+        },
+        "XOM": {
+          "sharpe": 0.44608627162140807,
+          "max_drawdown": -0.18918179006764746,
+          "annualized_turnover": 0.33555259653794944,
+          "hit_rate": 0.5193075898801598,
+          "total_net_return": 0.2513757379004464,
+          "n_days": 751
+        }
+      },
+      "portfolio": {
+        "0bps": {
+          "sharpe": 1.473359873987821,
+          "total_net_return": 0.8113820310303002
+        },
+        "5bps": {
+          "sharpe": 1.4722691164142836,
+          "total_net_return": 0.8104838481147356
+        },
+        "10bps": {
+          "sharpe": 1.4711721284637287,
+          "total_net_return": 0.8095856651991606
+        },
+        "25bps": {
+          "sharpe": 1.4678438991301412,
+          "total_net_return": 0.8068911164524584
+        }
+      }
+    }
+  },
+  "verdicts": {
+    "H1_lstm_vs_persistence": {
+      "delta_point": -0.28115019950797837,
+      "lo": -1.2488375226195634,
+      "hi": 0.7309517772014724,
+      "verdict": "not separable"
+    },
+    "H1_lstm_vs_buyhold": {
+      "delta_point": -1.2262814952512382,
+      "lo": -2.1524467256227187,
+      "hi": -0.37306941639734614,
+      "verdict": "B beats A"
+    },
+    "H2_mom126_vs_buyhold": {
+      "delta_point": -0.6848912242444031,
+      "lo": -1.4259424399892806,
+      "hi": -0.04175722947911744,
+      "verdict": "B beats A"
+    },
+    "H2_meanrev_vs_buyhold": {
+      "delta_point": -1.3514095066711633,
+      "lo": -2.3050209206297323,
+      "hi": -0.5667613072232239,
+      "verdict": "B beats A"
+    }
+  }
+}
