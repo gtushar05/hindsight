@@ -49,7 +49,9 @@ def backtest(close: pd.Series, positions: pd.Series,
     gross = p.shift(1) * r                    # p_t earns r_{t+1}
     cost = cost_bps * BPS * dp.abs().shift(1) # |p_t − p_{t−1}| booked at t+1
     out = pd.DataFrame({"gross": gross, "cost": cost,
-                        "net": gross - cost}).iloc[1:]
+                        "net": gross - cost,
+                        "turnover": dp.abs().shift(1),   # |Δp| landing that day
+                        "exposure": p.shift(1)}).iloc[1:] # the p_t earning it
     out["equity"] = (1.0 + out["net"]).cumprod()
     return out
 
