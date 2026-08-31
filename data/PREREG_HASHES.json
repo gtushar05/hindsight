@@ -1,0 +1,37 @@
+{
+  "oos_start": "2023-01-01",
+  "tickers": {
+    "AAPL": {
+      "oos_slice_sha256": "60a715e6ea60e5dbd3b0e7713d0fa1c353bfb2623fb19479bc0d758a1a4c6cca",
+      "dev_rows": 3272,
+      "oos_rows": 752,
+      "dev_end": "2022-12-30",
+      "oos_first": "2023-01-03",
+      "oos_last": "2025-12-31"
+    },
+    "JNJ": {
+      "oos_slice_sha256": "38eac3547190e5ac09b616e079ed30be6974c87125481ab4583751dea3a19589",
+      "dev_rows": 3272,
+      "oos_rows": 752,
+      "dev_end": "2022-12-30",
+      "oos_first": "2023-01-03",
+      "oos_last": "2025-12-31"
+    },
+    "JPM": {
+      "oos_slice_sha256": "33ef353cea402c6c37bf5c0da2b42662b9dfef801fd751a14562f52556c425d4",
+      "dev_rows": 3272,
+      "oos_rows": 752,
+      "dev_end": "2022-12-30",
+      "oos_first": "2023-01-03",
+      "oos_last": "2025-12-31"
+    },
+    "XOM": {
+      "oos_slice_sha256": "1770c9201e3b14bf9f23b1014fa60a5bfaafe0df4f2c165faa88567328e8e538",
+      "dev_rows": 3272,
+      "oos_rows": 752,
+      "dev_end": "2022-12-30",
+      "oos_first": "2023-01-03",
+      "oos_last": "2025-12-31"
+    }
+  }
+}
